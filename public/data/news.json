@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "mlb-e7dbc82c7d9b",
+      "articleFile": "./data/articles/mlb-e7dbc82c7d9b.json",
+      "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers?",
+      "titleKo": "FA 좌완 투수 한 쌍에게 패한 후 양키스는 어떻게 전환할 것인가?",
+      "link": "https://www.mlb.com/news/yankees-free-agent-options-after-morejon-vesia-deals",
+      "pubDate": "2026-11-29T01:28:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 10,
+      "bodyVerified": true,
+      "bodyChars": 7352,
+      "sourceWordCount": 2114,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-11-29T03:03:34.847Z"
+    },
+    {
+      "id": "mlb-484e7c18ae1b",
+      "articleFile": "./data/articles/mlb-484e7c18ae1b.json",
+      "title": "Taveras joins Mets on Minor League deal to compete for OF role (report)",
+      "titleKo": "타베라스는 OF 역할을 놓고 경쟁하기 위해 마이너 리그 계약으로 메츠에 합류했습니다(보고)",
+      "link": "https://www.mlb.com/news/leody-taveras-mets-minor-league-contract",
+      "pubDate": "2026-11-29T01:02:54.914Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 4,
+      "bodyVerified": true,
+      "bodyChars": 858,
+      "sourceWordCount": 270,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-11-29T03:03:41.466Z"
+    },
+    {
       "id": "mlb-f70859c8ecac",
       "articleFile": "./data/articles/mlb-f70859c8ecac.json",
       "title": "Casas makes GRAND long-awaited return to game action with LIDOM slam",
@@ -33,40 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-11-27T04:17:26.620Z"
-    },
-    {
-      "id": "mlb-5c98d061692a",
-      "articleFile": "./data/articles/mlb-5c98d061692a.json",
-      "title": "The 16 most jaw-dropping Statcast feats of 2026",
-      "titleKo": "2026년 가장 놀라운 Statcast 업적 16가지",
-      "link": "https://www.mlb.com/news/top-statcast-plays-of-2026",
-      "pubDate": "2026-11-27T01:56:06.026Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 12,
-      "bodyVerified": true,
-      "bodyChars": 8714,
-      "sourceWordCount": 2638,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-11-27T04:17:48.764Z"
-    },
-    {
-      "id": "mlb-b31471866de1",
-      "articleFile": "./data/articles/mlb-b31471866de1.json",
-      "title": "Presenting the 2026 ... All-Awardless Team!",
-      "titleKo": "2026년... 수상 경력이 없는 팀을 소개합니다!",
-      "link": "https://www.mlb.com/news/mlb-all-awardless-team-2026",
-      "pubDate": "2026-11-27T01:55:37.517Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 12,
-      "bodyVerified": true,
-      "bodyChars": 8698,
-      "sourceWordCount": 2636,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-11-27T04:17:55.332Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-11-28T03:57:21.608Z"
+  "updatedAt": "2026-11-29T03:07:24.284Z"
 }
