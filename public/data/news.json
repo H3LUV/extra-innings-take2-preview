@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "mlb-ef81a6fd46cf",
+      "articleFile": "./data/articles/mlb-ef81a6fd46cf.json",
+      "title": "Padres go from quiet spectators to free agency bombshells in less than half an hour",
+      "titleKo": "파드레스는 30분도 안 되어 조용한 관중에서 자유계약선수(FA) 폭탄 선언으로 전환합니다.",
+      "link": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+      "pubDate": "2026-11-30T03:20:19.472Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 8,
+      "bodyVerified": true,
+      "bodyChars": 5848,
+      "sourceWordCount": 1660,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-11-30T03:27:34.099Z"
+    },
+    {
       "id": "mlb-e7dbc82c7d9b",
       "articleFile": "./data/articles/mlb-e7dbc82c7d9b.json",
       "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers?",
@@ -50,23 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-11-28T03:55:01.162Z"
-    },
-    {
-      "id": "mlb-1e67a951e88f",
-      "articleFile": "./data/articles/mlb-1e67a951e88f.json",
-      "title": "Hot Stove Rumors: Arozarena, Suzuki, Morejon, Blue Jays, Orioles",
-      "titleKo": "핫 스토브 루머: 아로자레나, 스즈키, 모레존, 블루제이스, 오리올스",
-      "link": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-25",
-      "pubDate": "2026-11-27T03:03:00Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 15,
-      "bodyVerified": true,
-      "bodyChars": 11521,
-      "sourceWordCount": 3279,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-11-27T04:17:26.620Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-11-29T03:07:24.284Z"
+  "updatedAt": "2026-11-30T03:31:05.229Z"
 }
