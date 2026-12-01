@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "mlb-2883e8f750c1",
+      "articleFile": "./data/articles/mlb-2883e8f750c1.json",
+      "title": "Free agent re-rank! The top names still available after flurry of deals",
+      "titleKo": "FA 재순위! 많은 거래 후에도 여전히 사용 가능한 인기 이름",
+      "link": "https://www.mlb.com/news/ranking-2026-2027-mlb-free-agents-remaining-on-market",
+      "pubDate": "2026-12-01T05:00:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 12,
+      "bodyVerified": true,
+      "bodyChars": 9470,
+      "sourceWordCount": 2591,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-01T10:57:03.591Z"
+    },
+    {
       "id": "mlb-ef81a6fd46cf",
       "articleFile": "./data/articles/mlb-ef81a6fd46cf.json",
       "title": "Padres go from quiet spectators to free agency bombshells in less than half an hour",
@@ -50,23 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-11-29T03:03:41.466Z"
-    },
-    {
-      "id": "mlb-f70859c8ecac",
-      "articleFile": "./data/articles/mlb-f70859c8ecac.json",
-      "title": "Casas makes GRAND long-awaited return to game action with LIDOM slam",
-      "titleKo": "Casas는 LIDOM 슬램으로 GRAND를 게임 액션으로 복귀시킵니다.",
-      "link": "https://www.mlb.com/news/triston-casas-hits-grand-slam-in-dominican-winter-league",
-      "pubDate": "2026-11-28T03:33:12.083Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 7,
-      "bodyVerified": true,
-      "bodyChars": 5112,
-      "sourceWordCount": 1430,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-11-28T03:55:01.162Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-11-30T03:31:05.229Z"
+  "updatedAt": "2026-12-01T11:03:11.464Z"
 }
