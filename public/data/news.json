@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "mlb-64ebe1f52ec1",
+      "articleFile": "./data/articles/mlb-64ebe1f52ec1.json",
+      "title": "The best baseball players born on Dec. 4",
+      "titleKo": "12월 4일에 태어난 야구 최고의 선수들",
+      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
+      "pubDate": "2026-12-04T05:00:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 8,
+      "bodyVerified": true,
+      "bodyChars": 5329,
+      "sourceWordCount": 1715,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-04T11:04:09.606Z"
+    },
+    {
+      "id": "mlb-3cf386ba54aa",
+      "articleFile": "./data/articles/mlb-3cf386ba54aa.json",
+      "title": "10 moments that defined Lee Smith's career",
+      "titleKo": "리 스미스의 경력을 정의한 10가지 순간",
+      "link": "https://www.mlb.com/news/lee-smith-top-career-moments",
+      "pubDate": "2026-12-04T04:23:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 10,
+      "bodyVerified": true,
+      "bodyChars": 7116,
+      "sourceWordCount": 2296,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-04T11:04:33.586Z"
+    },
+    {
       "id": "mlb-feaad3088d5e",
       "articleFile": "./data/articles/mlb-feaad3088d5e.json",
       "title": "An Alec Burleson Extension Was in the Cards",
@@ -33,40 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-12-03T21:35:21.942Z"
-    },
-    {
-      "id": "mlb-9adea19dc491",
-      "articleFile": "./data/articles/mlb-9adea19dc491.json",
-      "title": "Red Sox Trade Jarren Duran to Padres",
-      "titleKo": "레드삭스, 자렌 듀란을 파드레스로 트레이드",
-      "link": "https://blogs.fangraphs.com/red-sox-trade-jarren-duran-to-padres/",
-      "pubDate": "2026-12-03T16:35:11+00:00",
-      "source": "FanGraphs",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 11,
-      "bodyVerified": true,
-      "bodyChars": 7183,
-      "sourceWordCount": 2380,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-03T21:35:48.366Z"
-    },
-    {
-      "id": "mlb-5b33eed7ed5c",
-      "articleFile": "./data/articles/mlb-5b33eed7ed5c.json",
-      "title": "Mason Miller Signs Delightfully Convoluted Extension",
-      "titleKo": "메이슨 밀러(Mason Miller), 유쾌하고 복잡한 확장 계약 체결",
-      "link": "https://blogs.fangraphs.com/mason-miller-signs-delightfully-convoluted-extension/",
-      "pubDate": "2026-12-03T15:20:20+00:00",
-      "source": "FanGraphs",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 10,
-      "bodyVerified": true,
-      "bodyChars": 6301,
-      "sourceWordCount": 2100,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-03T21:36:16.041Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-03T21:36:16.042Z"
+  "updatedAt": "2026-12-04T11:04:33.586Z"
 }
