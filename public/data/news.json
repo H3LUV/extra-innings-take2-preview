@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "mlb-98069bf506b3",
+      "articleFile": "./data/articles/mlb-98069bf506b3.json",
+      "title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
+      "titleKo": "여러분, 터보 욕조를 시작해 보세요! 트윈스 계열사, '27년 새 아이덴티티 출시",
+      "link": "https://www.mlb.com/news/twins-double-a-affiliate-unveils-turbo-tubs-logos",
+      "pubDate": "2026-12-04T23:00:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 4,
+      "bodyVerified": true,
+      "bodyChars": 2060,
+      "sourceWordCount": 647,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-05T03:39:27.058Z"
+    },
+    {
+      "id": "mlb-bdd3248bbf4e",
+      "articleFile": "./data/articles/mlb-bdd3248bbf4e.json",
+      "title": "Former saves leader Estévez among 13 Giants non-roster invitees",
+      "titleKo": "전 선수는 로스터에 포함되지 않은 13명의 자이언츠 초대 선수 중 리더 Estévez를 구했습니다.",
+      "link": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
+      "pubDate": "2026-12-04T22:13:31.559Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 8,
+      "bodyVerified": true,
+      "bodyChars": 5544,
+      "sourceWordCount": 1702,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-05T03:39:53.584Z"
+    },
+    {
       "id": "mlb-64ebe1f52ec1",
       "articleFile": "./data/articles/mlb-64ebe1f52ec1.json",
       "title": "The best baseball players born on Dec. 4",
@@ -33,40 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-12-04T11:04:33.586Z"
-    },
-    {
-      "id": "mlb-feaad3088d5e",
-      "articleFile": "./data/articles/mlb-feaad3088d5e.json",
-      "title": "An Alec Burleson Extension Was in the Cards",
-      "titleKo": "Alec Burleson 확장이 카드에 포함되었습니다",
-      "link": "https://blogs.fangraphs.com/an-alec-burleson-extension-was-in-the-cards/",
-      "pubDate": "2026-12-03T19:20:32+00:00",
-      "source": "FanGraphs",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 7,
-      "bodyVerified": true,
-      "bodyChars": 4700,
-      "sourceWordCount": 1545,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-03T21:34:04.350Z"
-    },
-    {
-      "id": "mlb-e526e9b3d2c0",
-      "articleFile": "./data/articles/mlb-e526e9b3d2c0.json",
-      "title": "2027 Contemporary Baseball Era Committee Candidate: Sandy Alderson",
-      "titleKo": "2027 현대야구시대위원회 후보: 샌디 앨더슨",
-      "link": "https://blogs.fangraphs.com/2027-contemporary-baseball-era-committee-candidate-sandy-alderson/",
-      "pubDate": "2026-12-03T18:20:23+00:00",
-      "source": "FanGraphs",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 29,
-      "bodyVerified": true,
-      "bodyChars": 21699,
-      "sourceWordCount": 6384,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-03T21:35:21.942Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-04T11:04:33.586Z"
+  "updatedAt": "2026-12-05T03:41:40.312Z"
 }
