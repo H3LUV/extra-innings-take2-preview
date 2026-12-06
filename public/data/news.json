@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "mlb-d8dc6a48649e",
+      "articleFile": "./data/articles/mlb-d8dc6a48649e.json",
+      "title": "The case for each HOF Contemporary Era candidate",
+      "titleKo": "각 HOF 현대 시대 후보자의 사례",
+      "link": "https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
+      "pubDate": "2026-12-06T03:08:26.178Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 12,
+      "bodyVerified": true,
+      "bodyChars": 8225,
+      "sourceWordCount": 2696,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-06T03:16:37.727Z"
+    },
+    {
+      "id": "mlb-5d96c4988bf5",
+      "articleFile": "./data/articles/mlb-5d96c4988bf5.json",
+      "title": "Remembering Gehrig's special HOF election",
+      "titleKo": "Gehrig의 HOF 특별 선거를 기억하며",
+      "link": "https://www.mlb.com/news/lou-gehrig-hall-of-fame-special-election",
+      "pubDate": "2026-12-05T21:55:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 11,
+      "bodyVerified": true,
+      "bodyChars": 7896,
+      "sourceWordCount": 2511,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-06T03:16:55.801Z"
+    },
+    {
       "id": "mlb-98069bf506b3",
       "articleFile": "./data/articles/mlb-98069bf506b3.json",
       "title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
@@ -33,40 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-12-05T03:39:53.584Z"
-    },
-    {
-      "id": "mlb-64ebe1f52ec1",
-      "articleFile": "./data/articles/mlb-64ebe1f52ec1.json",
-      "title": "The best baseball players born on Dec. 4",
-      "titleKo": "12월 4일에 태어난 야구 최고의 선수들",
-      "link": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
-      "pubDate": "2026-12-04T05:00:00Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 8,
-      "bodyVerified": true,
-      "bodyChars": 5329,
-      "sourceWordCount": 1715,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-04T11:04:09.606Z"
-    },
-    {
-      "id": "mlb-3cf386ba54aa",
-      "articleFile": "./data/articles/mlb-3cf386ba54aa.json",
-      "title": "10 moments that defined Lee Smith's career",
-      "titleKo": "리 스미스의 경력을 정의한 10가지 순간",
-      "link": "https://www.mlb.com/news/lee-smith-top-career-moments",
-      "pubDate": "2026-12-04T04:23:00Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 10,
-      "bodyVerified": true,
-      "bodyChars": 7116,
-      "sourceWordCount": 2296,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-04T11:04:33.586Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-05T03:41:40.312Z"
+  "updatedAt": "2026-12-06T03:17:22.066Z"
 }
