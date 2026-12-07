@@ -1,21 +1,55 @@
 {
   "items": [
     {
-      "id": "mlb-d8dc6a48649e",
-      "articleFile": "./data/articles/mlb-d8dc6a48649e.json",
-      "title": "The case for each HOF Contemporary Era candidate",
-      "titleKo": "각 HOF 현대 시대 후보자의 사례",
-      "link": "https://www.mlb.com/news/case-for-2027-mlb-hall-of-fame-contemporary-era-candidates",
-      "pubDate": "2026-12-06T03:08:26.178Z",
+      "id": "mlb-f8e9c0232a13",
+      "articleFile": "./data/articles/mlb-f8e9c0232a13.json",
+      "title": "Baker to be enshrined in Hall of Fame following one-of-a-kind baseball career",
+      "titleKo": "베이커, 독특한 야구 경력을 이어 명예의 전당에 헌액",
+      "link": "https://www.mlb.com/news/dusty-baker-elected-to-baseball-hall-of-fame-by-contemporary-baseball-era-committee",
+      "pubDate": "2026-12-07T03:13:59.166Z",
       "source": "MLB.com",
       "category": "미국 현지 읽을거리",
-      "readingMinutes": 12,
+      "readingMinutes": 9,
       "bodyVerified": true,
-      "bodyChars": 8225,
-      "sourceWordCount": 2696,
+      "bodyChars": 6162,
+      "sourceWordCount": 1947,
       "translationType": "full",
       "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-06T03:16:37.727Z"
+      "translatedAt": "2026-12-07T03:31:57.861Z"
+    },
+    {
+      "id": "mlb-d05f4b113aa2",
+      "articleFile": "./data/articles/mlb-d05f4b113aa2.json",
+      "title": "Four-time World Series champ Bochy earns spot in Cooperstown",
+      "titleKo": "월드 시리즈 4회 챔피언 보치(Bochy), 쿠퍼스타운(Cooperstown) 진출",
+      "link": "https://www.mlb.com/news/bruce-bochy-elected-to-national-baseball-hall-of-fame",
+      "pubDate": "2026-12-07T02:45:40.929Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 7,
+      "bodyVerified": true,
+      "bodyChars": 5163,
+      "sourceWordCount": 1600,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-07T03:32:08.606Z"
+    },
+    {
+      "id": "mlb-a0cb8df7ff9e",
+      "articleFile": "./data/articles/mlb-a0cb8df7ff9e.json",
+      "title": "Everything you need to know about Baseball Hall of Fame voting",
+      "titleKo": "야구 명예의 전당 투표에 대해 알아야 할 모든 것",
+      "link": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
+      "pubDate": "2026-12-07T01:52:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 8,
+      "bodyVerified": true,
+      "bodyChars": 5348,
+      "sourceWordCount": 1804,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-07T03:32:28.723Z"
     },
     {
       "id": "mlb-5d96c4988bf5",
@@ -33,40 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-12-06T03:16:55.801Z"
-    },
-    {
-      "id": "mlb-98069bf506b3",
-      "articleFile": "./data/articles/mlb-98069bf506b3.json",
-      "title": "Gentlemen, start your Turbo Tubs! Twins' affiliate launches new identity for '27",
-      "titleKo": "여러분, 터보 욕조를 시작해 보세요! 트윈스 계열사, '27년 새 아이덴티티 출시",
-      "link": "https://www.mlb.com/news/twins-double-a-affiliate-unveils-turbo-tubs-logos",
-      "pubDate": "2026-12-04T23:00:00Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 4,
-      "bodyVerified": true,
-      "bodyChars": 2060,
-      "sourceWordCount": 647,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-05T03:39:27.058Z"
-    },
-    {
-      "id": "mlb-bdd3248bbf4e",
-      "articleFile": "./data/articles/mlb-bdd3248bbf4e.json",
-      "title": "Former saves leader Estévez among 13 Giants non-roster invitees",
-      "titleKo": "전 선수는 로스터에 포함되지 않은 13명의 자이언츠 초대 선수 중 리더 Estévez를 구했습니다.",
-      "link": "https://www.mlb.com/news/giants-2027-spring-training-non-roster-invitees",
-      "pubDate": "2026-12-04T22:13:31.559Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 8,
-      "bodyVerified": true,
-      "bodyChars": 5544,
-      "sourceWordCount": 1702,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-05T03:39:53.584Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-06T03:17:22.066Z"
+  "updatedAt": "2026-12-07T03:32:57.126Z"
 }
