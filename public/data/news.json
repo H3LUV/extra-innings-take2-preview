@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "mlb-0a4f5be5d73e",
+      "articleFile": "./data/articles/mlb-0a4f5be5d73e.json",
+      "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
+      "titleKo": "풀오버, 폴리에스터, 페넌트: 보스턴의 대담한 70년대 룩",
+      "link": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
+      "pubDate": "2026-12-15T22:23:49.642Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 11,
+      "bodyVerified": true,
+      "bodyChars": 7910,
+      "sourceWordCount": 2359,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-16T09:52:40.121Z"
+    },
+    {
       "id": "mlb-43150d2d8f4e",
       "articleFile": "./data/articles/mlb-43150d2d8f4e.json",
       "title": "D.C. Council approves $410M in bonds for Nationals Park upgrades",
@@ -50,23 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-12-16T09:52:22.101Z"
-    },
-    {
-      "id": "mlb-0a4f5be5d73e",
-      "articleFile": "./data/articles/mlb-0a4f5be5d73e.json",
-      "title": "Pullovers, polyester and pennants: Boston's bold '70s look",
-      "titleKo": "풀오버, 폴리에스터, 페넌트: 보스턴의 대담한 70년대 룩",
-      "link": "https://www.mlb.com/news/red-sox-1970s-pullover-uniforms-history",
-      "pubDate": "2026-12-15T22:23:49.642Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 11,
-      "bodyVerified": true,
-      "bodyChars": 7910,
-      "sourceWordCount": 2359,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-16T09:52:40.121Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-16T09:52:40.121Z"
+  "updatedAt": "2026-12-17T02:28:31.990Z"
 }
