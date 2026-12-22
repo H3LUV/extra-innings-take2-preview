@@ -5,11 +5,11 @@
   "players": [],
   "method": "시즌 180타석 이상, 최근·직전 14일 각각 28타석 이상, 최근 OPS 0.700 이상인 타자 대상. 원인이나 지속 가능성은 추론하지 않습니다.",
   "range": {
-    "recentStart": "2026-12-08",
-    "recentEnd": "2026-12-21",
-    "previousStart": "2026-11-24",
-    "previousEnd": "2026-12-07"
+    "recentStart": "2026-12-09",
+    "recentEnd": "2026-12-22",
+    "previousStart": "2026-11-25",
+    "previousEnd": "2026-12-08"
   },
-  "updatedAt": "2026-12-22T02:57:48.525Z",
+  "updatedAt": "2026-12-22T20:42:47.092Z",
   "source": "MLB Stats API"
 }
