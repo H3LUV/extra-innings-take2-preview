@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "mlb-fa12141dc094",
+      "articleFile": "./data/articles/mlb-fa12141dc094.json",
+      "title": "Reds hire Wittgren as assistant pitching coach",
+      "titleKo": "레즈, 비트그렌을 보조 투수코치로 고용",
+      "link": "https://www.mlb.com/news/nick-wittgren-hired-as-reds-assistant-pitching-coach",
+      "pubDate": "2026-12-23T21:45:54.805Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 4,
+      "bodyVerified": true,
+      "bodyChars": 3004,
+      "sourceWordCount": 224,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-24T02:41:00.592Z"
+    },
+    {
       "id": "mlb-16f43054a150",
       "articleFile": "./data/articles/mlb-16f43054a150.json",
       "title": "Yordan Alvarez, Luck, and Other Random Musings",
@@ -50,23 +67,6 @@
       "translationType": "full",
       "pipelineVersion": "reader-v6",
       "translatedAt": "2026-12-23T02:26:04.666Z"
-    },
-    {
-      "id": "mlb-5319444c7028",
-      "articleFile": "./data/articles/mlb-5319444c7028.json",
-      "title": "How Chicago's 'Take Me Out to the Ballgame' tradition has stood the test of time",
-      "titleKo": "시카고의 'Take Me Out to the Ballgame' 전통이 어떻게 시간의 시험을 견뎌왔는지",
-      "link": "https://www.mlb.com/news/why-cubs-fans-sing-take-me-out-to-the-ballgame",
-      "pubDate": "2026-12-22T03:05:00Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 11,
-      "bodyVerified": true,
-      "bodyChars": 9787,
-      "sourceWordCount": 2485,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-22T03:20:50.944Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-23T02:26:34.213Z"
+  "updatedAt": "2026-12-24T02:43:02.884Z"
 }
