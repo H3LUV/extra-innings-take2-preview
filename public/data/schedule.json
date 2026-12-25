@@ -1,8 +1,8 @@
 {
-  "start": "2026-12-23",
-  "end": "2026-12-25",
-  "defaultDate": "2026-12-24",
+  "start": "2026-12-24",
+  "end": "2026-12-26",
+  "defaultDate": "2026-12-25",
   "byDate": {},
-  "updatedAt": "2026-12-24T14:39:55.183Z",
+  "updatedAt": "2026-12-25T02:01:54.755Z",
   "source": "MLB Stats API"
 }
