@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "mlb-d9ba5ab16280",
+      "articleFile": "./data/articles/mlb-d9ba5ab16280.json",
+      "title": "These 10 prospects are one tool away",
+      "titleKo": "이 10명의 잠재 고객은 하나의 도구로 가능합니다.",
+      "link": "https://www.mlb.com/news/potential-breakout-prospects-missing-one-tool",
+      "pubDate": "2026-12-30T20:30:00Z",
+      "source": "MLB.com",
+      "category": "미국 현지 읽을거리",
+      "readingMinutes": 9,
+      "bodyVerified": true,
+      "bodyChars": 6858,
+      "sourceWordCount": 2053,
+      "translationType": "full",
+      "pipelineVersion": "reader-v6",
+      "translatedAt": "2026-12-31T02:45:53.259Z"
+    },
+    {
       "id": "mlb-5bc1033e8376",
       "articleFile": "./data/articles/mlb-5bc1033e8376.json",
       "title": "20 exciting prospects set for professional debuts in 2027",
@@ -18,55 +35,38 @@
       "translatedAt": "2026-12-30T02:43:45.849Z"
     },
     {
-      "id": "mlb-cae342bd34ae",
-      "articleFile": "./data/articles/mlb-cae342bd34ae.json",
-      "title": "Acta, Espada, others give coaching advice at MLBPAA summit",
-      "titleKo": "Acta, Espada 등이 MLBPAA 정상회담에서 코칭 조언 제공",
-      "link": "https://www.mlb.com/news/mlbpaa-summit-includes-coaching-playbook-panel",
-      "pubDate": "2026-12-29T05:00:05.211Z",
+      "id": "mlb-e75e7d65c24a",
+      "articleFile": "./data/articles/mlb-e75e7d65c24a.json",
+      "title": "More than 60 years later, Vin's Koufax call is still perfect",
+      "titleKo": "60여년이 지난 지금도 빈의 쿠팩스 통화는 여전히 완벽하다",
+      "link": "https://www.mlb.com/news/vin-scully-call-of-sandy-koufax-perfect-game-60-years-later",
+      "pubDate": "2026-12-30T05:01:00Z",
       "source": "MLB.com",
       "category": "미국 현지 읽을거리",
-      "readingMinutes": 4,
+      "readingMinutes": 8,
       "bodyVerified": true,
-      "bodyChars": 2799,
-      "sourceWordCount": 851,
+      "bodyChars": 5452,
+      "sourceWordCount": 1697,
       "translationType": "full",
       "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-30T02:44:08.269Z"
+      "translatedAt": "2026-12-31T02:46:24.212Z"
     },
     {
-      "id": "mlb-603fd48e30c2",
-      "articleFile": "./data/articles/mlb-603fd48e30c2.json",
-      "title": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
-      "titleKo": "33이닝. 8시간. 3개의 화재. 1 경찰에 신고하세요. 야구 역사상 가장 긴 경기의 서사시",
-      "link": "https://www.mlb.com/news/the-longest-professional-baseball-game-ever-played",
-      "pubDate": "2026-12-29T05:00:00Z",
-      "source": "MLB.com",
-      "category": "미국 현지 읽을거리",
-      "readingMinutes": 13,
-      "bodyVerified": true,
-      "bodyChars": 8714,
-      "sourceWordCount": 2766,
-      "translationType": "full",
-      "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-30T02:44:45.813Z"
-    },
-    {
-      "id": "mlb-b72399ba7ad7",
-      "articleFile": "./data/articles/mlb-b72399ba7ad7.json",
-      "title": "6 reasons David Wright belongs in the Hall",
-      "titleKo": "David Wright가 홀에 속한 6가지 이유",
-      "link": "https://www.mlb.com/news/david-wright-hall-of-fame-case",
-      "pubDate": "2026-12-29T05:00:00Z",
+      "id": "mlb-0d139449554f",
+      "articleFile": "./data/articles/mlb-0d139449554f.json",
+      "title": "250 for 250: Top 10 perfectos and no-nos",
+      "titleKo": "250 대 250: 완벽하고 절대 안 되는 상위 10가지",
+      "link": "https://www.mlb.com/news/top-perfect-games-and-no-hitters-in-mlb-history",
+      "pubDate": "2026-12-30T05:01:00Z",
       "source": "MLB.com",
       "category": "미국 현지 읽을거리",
       "readingMinutes": 5,
       "bodyVerified": true,
-      "bodyChars": 3760,
-      "sourceWordCount": 1187,
+      "bodyChars": 3829,
+      "sourceWordCount": 1075,
       "translationType": "full",
       "pipelineVersion": "reader-v6",
-      "translatedAt": "2026-12-30T02:45:08.606Z"
+      "translatedAt": "2026-12-31T02:46:40.468Z"
     }
   ],
   "message": "미국 현지 기사 중 광고·회원가입 문구를 제거하고 제목과 본문 전체 자동 번역이 완료된 기사만 제공합니다.",
@@ -74,5 +74,5 @@
   "translationPolicy": "clean_full_translation_keep_previous_on_failure",
   "pipelineVersion": "reader-v6",
   "selectedCount": 4,
-  "updatedAt": "2026-12-30T02:45:08.607Z"
+  "updatedAt": "2026-12-31T02:46:40.469Z"
 }
